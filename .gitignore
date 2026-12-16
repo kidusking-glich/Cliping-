@@ -1,0 +1,20 @@
+# Video & audio files anywhere in the repo
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.m4a
+*.mp3
+*.wav
+
+# Output & raw footage folders (includes QA images)
+rendered/
+creators/*/raw/
+creators/*/rendered/
+
+# Python environment, Whisper models, and caches
+.venv/
+.models/
+__pycache__/
+*.pyc

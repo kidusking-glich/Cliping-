@@ -1,0 +1,23 @@
+{
+  "creator": "TJR",
+  "campaign": "TJR $100,000 Clipping Campaign — Reach Campaign",
+  "platforms": ["TikTok", "Instagram Reels", "YouTube Shorts"],
+  "required_caption_hashtag": "#TJR",
+  "on_screen_logos_allowed": false,
+  "on_screen_handle": null,
+  "language": "en",
+  "audience_target": ["US", "CA", "AU", "UK", "NZ"],
+  "must_feature_creator": true,
+  "no_ai_generated_content": true,
+  "no_negative_framing_or_hate_farming": true,
+  "min_duration_s": 15.0,
+  "max_duration_s": 60.0,
+  "min_views_mvr": 5000,
+  "submit_within_minutes": 30,
+  "webcam_pip_box": {
+    "x": 1305,
+    "y": 734,
+    "w": 615,
+    "h": 346
+  }
+}

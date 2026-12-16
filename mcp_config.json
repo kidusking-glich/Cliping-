@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "kube-clip-editor": {
+      "command": "/home/zenkid/Documents/ydl/.venv/bin/python",
+      "args": [
+        "/home/zenkid/Documents/ydl/.agents/skills/kube-clip-editor/scripts/kube_mcp_server.py"
+      ]
+    },
+    "ffmpeg-mcp": {
+      "command": "/home/zenkid/Documents/ydl/.venv/bin/ffmpeg-mcp",
+      "args": [],
+      "env": {
+        "PATH": "/home/zenkid/Documents/ydl/.venv/bin:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  }
+}
